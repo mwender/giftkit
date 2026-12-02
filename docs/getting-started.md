@@ -22,7 +22,7 @@ Start in test mode, so you can try the form without real charges.
 
 1. Go to **Forms → Settings → Stripe**.
 2. Connect your Stripe account and choose **test mode**.
-3. Click **Configure Webhooks**. The Stripe Add-On sets up the webhook in Stripe for you.
+3. Check that **Webhooks** shows **Configured**. Version 7.0 and later of the Stripe Add-On sets up the webhook in Stripe for you when you connect. If it shows **Not Configured** or **Misconfigured**, or you're on an older version, click **Configure Webhooks**.
 
 The webhook matters: it's how Stripe tells your site that a payment went through or a monthly gift renewed. Without it, gifts stay marked as "Processing" in your entries.
 
@@ -54,13 +54,13 @@ With Stripe in test mode, give a few gifts as a donor would: one one-time gift, 
 
 Then check:
 
-- **Forms → Entries:** each gift is there, and after a moment its payment shows as paid (one-time) or active (monthly). If they stay "Processing", the webhook isn't reaching your site: click **Configure Webhooks** again.
+- **Forms → Entries:** each gift is there, and after a moment its payment shows as paid (one-time) or active (monthly). If they stay "Processing", the webhook isn't reaching your site: check the **Webhooks** status under **Forms → Settings → Stripe** and click **Configure Webhooks** if it isn't **Configured**.
 - **Stripe Dashboard:** each payment and subscription is there. One-time gifts are described with the gift, any fee and the entry number.
 - **Your email:** the admin notification arrived, and so did the donor thank-you, at the address you gave as the donor.
 
 ## 7. Go live
 
-1. Go to **Forms → Settings → Stripe**, switch to **live mode**, and click **Configure Webhooks** again. Live mode has its own webhook.
+1. Go to **Forms → Settings → Stripe**, switch to **live mode** and connect, then check that **Webhooks** shows **Configured**. Live mode has its own webhook, which the Stripe Add-On sets up when you connect; if it isn't **Configured**, click **Configure Webhooks**.
 2. If you added a [manage-your-gift link](stripe-customer-portal.md), replace the test link with the live one.
 3. Publish the page.
 
