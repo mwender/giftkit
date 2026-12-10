@@ -4,7 +4,7 @@
 **Contributors:** [TheWebist](https://profiles.wordpress.org/TheWebist/)  
 **Tags:** donations, donation form, gravity forms, stripe, nonprofit  
 **Requires at least:** 6.5  
-**Tested up to:** 7.1  
+**Tested up to:** 7.2  
 **Requires PHP:** 8.1  
 **Stable tag:** 1.1.0  
 **License:** GPL2+  
